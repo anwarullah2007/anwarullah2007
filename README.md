@@ -20,18 +20,17 @@ I'm **Mohamed Anwaarullah**, a B.Tech Computer Science student specializing in *
 - 🌱 Currently strengthening my skills in JavaScript, React, Node.js, Express, and MySQL.
 - 🏗️ Building **Kattidam**, a full-stack construction-materials e-commerce platform.
 - 🧠 I enjoy understanding how things work and turning concepts into real projects.
+- 🔭 Currently exploring **Generative AI** and **Agentic AI**—learning about LLMs, tool use, and AI-agent workflows.
 
 ---
 
 ## 🧰 Tech Stack
 
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/anwarullah2007/anwarullah2007/main/assets/stack-flow.svg" alt="Animated developer toolkit flow: frontend with JavaScript and React, backend with Node.js and Express, data with MySQL and Git, plus Generative AI and Agentic AI currently being explored." width="100%" />
+</p>
 
-<img src="./assets/animated-tech-stack.svg" width="100%" alt="Animated dark technology stack: JavaScript, React, Node.js, Express, MySQL, Python, C++, HTML, CSS, Tailwind, Git and GitHub" />
-
-<sub>Each technology tile has its own gentle floating motion.</sub>
-
-</div>
+<p align="center"><sub>Technologies I use today — and AI fields I'm currently exploring.</sub></p>
 
 ---
 
