@@ -27,9 +27,9 @@ I'm **Mohamed Anwaarullah**, a B.Tech Computer Science student specializing in *
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=1900&pause=500&color=0EA5E9&center=true&vCenter=true&width=650&lines=JavaScript+%E2%86%92+React+%E2%86%92+Node.js;Express.js+%E2%86%92+MySQL;Python+%E2%80%A2+C%2B%2B+%E2%80%A2+Git+%E2%80%A2+GitHub" alt="Animated technology stack" />
+<img src="https://raw.githubusercontent.com/anwarullah2007/anwarullah2007/main/assets/animated-tech-stack.svg" width="100%" alt="Animated dark technology stack: JavaScript, React, Node.js, Express, MySQL, Python, C++, HTML, CSS, Tailwind, Git and GitHub" />
 
-[![Tech Stack](https://skillicons.dev/icons?i=javascript,react,nodejs,express,mysql,python,cpp,html,css,tailwind,git,github,vscode&theme=dark)](https://skillicons.dev)
+<sub>Each technology tile has its own gentle floating motion.</sub>
 
 </div>
 
@@ -57,7 +57,7 @@ A full-stack e-commerce platform for construction materials, designed for builde
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=anwarullah2007&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anwarullah2007&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Most used languages" />
 
-<img width="90%" src="https://streak-stats.demolab.com?user=anwarullah2007&theme=transparent&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub contribution streak" />
+<img width="90%" src="https://streak-stats.demolab.com?user=anwarullah2007&theme=dark&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
 
 </div>
 
