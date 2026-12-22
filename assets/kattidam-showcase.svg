@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
+<title id="title">Kattidam project showcase</title><desc id="desc">Animated dark showcase graphic representing the Kattidam construction materials storefront, admin dashboard, API and MySQL database.</desc>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081321"/><stop offset="1" stop-color="#14243a"/></linearGradient><linearGradient id="a"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#818cf8"/></linearGradient><filter id="g"><feGaussianBlur stdDeviation="4" result="x"/><feMerge><feMergeNode in="x"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1200" height="220" rx="22" fill="url(#b)" stroke="#263d59"/>
+<text x="54" y="58" fill="#f1f5f9" font-family="Arial,sans-serif" font-size="30" font-weight="700">KATTIDAM</text><text x="55" y="88" fill="#93a8c2" font-family="monospace" font-size="14" letter-spacing="2">CONSTRUCTION MATERIALS COMMERCE</text>
+<g font-family="monospace" font-size="15" text-anchor="middle">
+ <g><rect x="55" y="120" width="220" height="62" rx="12" fill="#10263b" stroke="#28617b"/><text x="165" y="157" fill="#67e8f9">CUSTOMER STOREFRONT</text></g>
+ <g><rect x="355" y="120" width="200" height="62" rx="12" fill="#10263b" stroke="#28617b"/><text x="455" y="157" fill="#93c5fd">EXPRESS REST API</text></g>
+ <g><rect x="635" y="120" width="200" height="62" rx="12" fill="#10263b" stroke="#28617b"/><text x="735" y="157" fill="#c4b5fd">MYSQL DATABASE</text></g>
+ <g><rect x="915" y="120" width="230" height="62" rx="12" fill="#10263b" stroke="#28617b"/><text x="1030" y="157" fill="#86efac">ADMIN PANEL</text></g>
+</g>
+<g fill="none" stroke="url(#a)" stroke-width="2.5"><path d="M275 151 H355"/><path d="M555 151 H635"/><path d="M835 151 H915"/></g>
+<g fill="#67e8f9" filter="url(#g)"><circle r="5"><animateMotion dur="2.4s" repeatCount="indefinite" path="M275 151 H355"/></circle><circle r="5"><animateMotion dur="2.8s" repeatCount="indefinite" path="M555 151 H635"/></circle><circle r="5"><animateMotion dur="2.6s" repeatCount="indefinite" path="M835 151 H915"/></circle></g>
+<text x="600" y="204" text-anchor="middle" fill="#8ca4c0" font-family="monospace" font-size="12">REACT + VITE  •  NODE.JS + EXPRESS  •  MYSQL</text>
+</svg>
