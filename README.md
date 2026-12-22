@@ -1,16 +1,12 @@
-<!-- Animated header -->
+<!-- Clean animated intro -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=190&section=header&text=Anwaarullah&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20Data%20Science&descAlignY=60&descSize=17" width="100%" alt="Anwaarullah — Full-Stack Developer" />
+# Hey, I'm Anwaarullah 👋
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+useful+things+with+code;Turning+ideas+into+working+products;Learning%2C+building%2C+and+improving+every+day" alt="Typing introduction" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=850&color=0EA5E9&center=true&vCenter=true&width=720&lines=Full-Stack+Developer+%7C+AI+%26+Data+Science;Building+useful+things+with+code;Learning%2C+building%2C+and+improving+every+day" alt="Animated introduction" />
 
-<p>
-  <a href="https://www.linkedin.com/in/anwarullah2007/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/anwarullah2007"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
+<a href="https://www.linkedin.com/in/anwarullah2007/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/anwarullah2007"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 </div>
 
@@ -27,11 +23,13 @@ I'm **Mohamed Anwaarullah**, a B.Tech Computer Science student specializing in *
 
 ---
 
-## 🛠️ Tech Stack
+## 🧰 Tech Stack
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=javascript,react,nodejs,express,mysql,python,cpp,html,css,tailwind,git,github,vscode&theme=dark)](https://skillicons.dev)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=1900&pause=500&color=0EA5E9&center=true&vCenter=true&width=650&lines=JavaScript+%E2%86%92+React+%E2%86%92+Node.js;Express.js+%E2%86%92+MySQL;Python+%E2%80%A2+C%2B%2B+%E2%80%A2+Git+%E2%80%A2+GitHub" alt="Animated technology stack" />
+
+[![Tech Stack](https://skillicons.dev/icons?i=javascript,react,nodejs,express,mysql,python,cpp,html,css,tailwind,git,github,vscode&theme=dark)](https://skillicons.dev)
 
 </div>
 
@@ -45,7 +43,7 @@ A full-stack e-commerce platform for construction materials, designed for builde
 
 - 🛒 Customer storefront with product discovery, filtering, technical specifications, and a persistent shopping cart.
 - 📦 Admin panel for product, category, and inventory management.
-- 🔐 JWT-protected admin authentication and role-based access.
+- 🔐 JWT-protected admin authentication.
 - ⚙️ REST API with a layered Express architecture and MySQL database.
 
 **Built with:** React · Vite · Tailwind CSS · Node.js · Express · MySQL
@@ -63,7 +61,7 @@ A full-stack e-commerce platform for construction materials, designed for builde
 
 </div>
 
-### 🐍 Contribution Snake
+## 🐍 Contribution Snake
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/anwarullah2007/anwarullah2007/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%" />
@@ -73,13 +71,11 @@ A full-stack e-commerce platform for construction materials, designed for builde
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with developers, learning from others, and exploring ideas.
-
 <div align="center">
-  <a href="https://www.linkedin.com/in/anwarullah2007/"><img src="https://img.shields.io/badge/LinkedIn-Mohamed%20Anwaarullah-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn profile" /></a>
-  <a href="https://github.com/anwarullah2007"><img src="https://img.shields.io/badge/GitHub-anwarullah2007-181717?style=flat-square&logo=github" alt="GitHub profile" /></a>
-</div>
 
-<div align="center">
-  <sub>Thanks for visiting my profile! Have a great day. ✨</sub>
+<a href="https://www.linkedin.com/in/anwarullah2007/"><img src="https://img.shields.io/badge/LinkedIn-Mohamed%20Anwaarullah-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn profile" /></a>
+<a href="https://github.com/anwarullah2007"><img src="https://img.shields.io/badge/GitHub-anwarullah2007-181717?style=flat-square&logo=github" alt="GitHub profile" /></a>
+
+<sub>Thanks for visiting my profile! ✨</sub>
+
 </div>
