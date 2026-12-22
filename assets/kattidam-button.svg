@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="76" viewBox="0 0 420 76" role="img" aria-labelledby="t d">
+<title id="t">Explore Kattidam</title><desc id="d">Animated dark button inviting visitors to explore the Kattidam GitHub repository.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#0e7490"/><stop offset="1" stop-color="#4f46e5"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect x="3" y="3" width="414" height="70" rx="16" fill="#0b1524" stroke="#29415f" stroke-width="1.5"/>
+<rect x="3" y="3" width="414" height="70" rx="16" fill="none" stroke="url(#g)" stroke-width="2.5" stroke-dasharray="95 733"><animate attributeName="stroke-dashoffset" values="0;-828" dur="5s" repeatCount="indefinite"/></rect>
+<text x="190" y="46" text-anchor="middle" fill="#e2e8f0" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700">Explore Kattidam</text>
+<g fill="none" stroke="#67e8f9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"><path d="M333 38h28m-10-10 10 10-10 10"><animateTransform attributeName="transform" type="translate" values="0 0;5 0;0 0" dur="1.6s" repeatCount="indefinite"/></path></g>
+<text x="190" y="60" text-anchor="middle" fill="#8ca4c0" font-family="monospace" font-size="9" letter-spacing="2">VIEW PROJECT REPOSITORY</text>
+</svg>
