@@ -27,7 +27,7 @@ I'm **Mohamed Anwaarullah**, a B.Tech Computer Science student specializing in *
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/anwarullah2007/anwarullah2007/main/assets/animated-tech-stack.svg" width="100%" alt="Animated dark technology stack: JavaScript, React, Node.js, Express, MySQL, Python, C++, HTML, CSS, Tailwind, Git and GitHub" />
+<img src="./assets/animated-tech-stack.svg" width="100%" alt="Animated dark technology stack: JavaScript, React, Node.js, Express, MySQL, Python, C++, HTML, CSS, Tailwind, Git and GitHub" />
 
 <sub>Each technology tile has its own gentle floating motion.</sub>
 
