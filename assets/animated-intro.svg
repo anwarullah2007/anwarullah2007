@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+<title id="title">Hey, I'm Anwaarullah</title><desc id="desc">A dark animated developer profile banner with glowing text and flowing particles.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#101b34"/></linearGradient>
+ <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#60a5fa"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="310" rx="24" fill="url(#bg)"/>
+<g fill="none" stroke="#29415f" opacity=".45"><path d="M0 245 Q250 120 480 240 T960 210 T1200 170"/><path d="M0 270 Q250 145 480 265 T960 235 T1200 195"/></g>
+<g fill="url(#cyan)" opacity=".75"><circle cx="105" cy="75" r="3"><animate attributeName="cy" values="75;54;75" dur="4s" repeatCount="indefinite"/></circle><circle cx="1080" cy="75" r="4"><animate attributeName="cy" values="75;96;75" dur="5s" repeatCount="indefinite"/></circle><circle cx="970" cy="245" r="2.5"><animate attributeName="r" values="2.5;5;2.5" dur="3s" repeatCount="indefinite"/></circle></g>
+<text x="600" y="126" text-anchor="middle" fill="#8b9bb4" font-family="monospace" font-size="17" letter-spacing="7">HELLO WORLD — I'M</text>
+<text x="600" y="194" text-anchor="middle" fill="url(#cyan)" filter="url(#glow)" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="800" letter-spacing="1">ANWAARULLAH<tspan fill="#e2e8f0"> ✦</tspan>
+<animate attributeName="opacity" values=".82;1;.82" dur="3.8s" repeatCount="indefinite"/></text>
+<text x="600" y="235" text-anchor="middle" fill="#c5d3e5" font-family="monospace" font-size="18">FULL-STACK DEVELOPER  •  AI &amp; DATA SCIENCE</text>
+<path d="M150 270 H1050" stroke="#263d59" stroke-width="1"/>
+<path d="M150 270 H1050" stroke="url(#cyan)" stroke-width="2" stroke-dasharray="85 965"><animate attributeName="stroke-dashoffset" values="0;-1050" dur="7s" repeatCount="indefinite"/></path>
+<circle r="5" fill="#67e8f9" filter="url(#glow)"><animateMotion dur="7s" repeatCount="indefinite" path="M150 270 H1050"/></circle>
+</svg>
