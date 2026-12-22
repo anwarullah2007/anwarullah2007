@@ -95,6 +95,7 @@ A full-stack construction-materials e-commerce platform designed for builders, c
 
 <a href="https://www.linkedin.com/in/anwarullah2007/"><img src="https://img.shields.io/badge/LinkedIn-Mohamed%20Anwaarullah-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn profile" /></a>
 <a href="https://github.com/anwarullah2007"><img src="https://img.shields.io/badge/GitHub-anwarullah2007-181717?style=flat-square&logo=github" alt="GitHub profile" /></a>
+<a href="https://leetcode.com/u/anwarullah/"><img src="https://img.shields.io/badge/LeetCode-anwarullah-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode profile" /></a>
 
 <sub>Thanks for visiting my profile! ✨</sub>
 
