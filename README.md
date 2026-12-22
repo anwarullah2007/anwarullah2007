@@ -1,9 +1,9 @@
-<!-- Clean animated intro -->
+<!-- Animated profile hero -->
 <div align="center">
 
-# Hey, I'm Anwaarullah 👋
+<img src="https://raw.githubusercontent.com/anwarullah2007/anwarullah2007/main/assets/animated-intro.svg" alt="Hey, I'm Anwaarullah — Full-Stack Developer and AI & Data Science student" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=850&color=0EA5E9&center=true&vCenter=true&width=720&lines=Full-Stack+Developer+%7C+AI+%26+Data+Science;Building+useful+things+with+code;Learning%2C+building%2C+and+improving+every+day" alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=850&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+useful+things+with+code;Learning%2C+building%2C+and+improving;Currently+exploring+Generative+AI+%26+Agentic+AI" alt="Animated introduction tagline" />
 
 <a href="https://www.linkedin.com/in/anwarullah2007/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/anwarullah2007"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -27,25 +27,43 @@ I'm **Mohamed Anwaarullah**, a B.Tech Computer Science student specializing in *
 ## 🧰 Tech Stack
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/anwarullah2007/anwarullah2007/main/assets/stack-flow.svg" alt="Animated developer toolkit flow: frontend with JavaScript and React, backend with Node.js and Express, data with MySQL and Git, plus Generative AI and Agentic AI currently being explored." width="100%" />
+  <img src="https://raw.githubusercontent.com/anwarullah2007/anwarullah2007/main/assets/stack-flow.svg" alt="Animated developer toolkit flow: frontend, backend, data and AI fields currently being explored." width="100%" />
 </p>
 
 <p align="center"><sub>Technologies I use today — and AI fields I'm currently exploring.</sub></p>
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Project — Kattidam
 
-### 🏗️ [Kattidam](https://github.com/anwarullah2007/kattidam)
+<div align="center">
 
-A full-stack e-commerce platform for construction materials, designed for builders, contractors, site engineers, and homebuilders.
+<a href="https://github.com/anwarullah2007/kattidam">
+  <img src="https://raw.githubusercontent.com/anwarullah2007/anwarullah2007/main/assets/kattidam-showcase.svg" alt="Animated Kattidam architecture showcase connecting customer storefront, Express REST API, MySQL database and admin panel" width="100%" />
+</a>
 
-- 🛒 Customer storefront with product discovery, filtering, technical specifications, and a persistent shopping cart.
+**[Explore Kattidam on GitHub →](https://github.com/anwarullah2007/kattidam)**
+
+</div>
+
+A full-stack construction-materials e-commerce platform designed for builders, contractors, site engineers, and homebuilders.
+
+| Customer experience | Admin experience |
+|:--:|:--:|
+| <a href="https://github.com/anwarullah2007/kattidam/blob/main/docs/screenshots/storefront-home.png"><img src="https://raw.githubusercontent.com/anwarullah2007/kattidam/main/docs/screenshots/storefront-home.png" alt="Kattidam customer storefront homepage" width="100%" /></a> | <a href="https://github.com/anwarullah2007/kattidam/blob/main/docs/screenshots/admin-dashboard.png"><img src="https://raw.githubusercontent.com/anwarullah2007/kattidam/main/docs/screenshots/admin-dashboard.png" alt="Kattidam admin dashboard" width="100%" /></a> |
+| **Storefront & material discovery** | **Admin dashboard & inventory overview** |
+| <a href="https://github.com/anwarullah2007/kattidam/blob/main/docs/screenshots/catalog-filter.png"><img src="https://raw.githubusercontent.com/anwarullah2007/kattidam/main/docs/screenshots/catalog-filter.png" alt="Kattidam materials catalog and filters" width="100%" /></a> | <a href="https://github.com/anwarullah2007/kattidam/blob/main/docs/screenshots/admin-products.png"><img src="https://raw.githubusercontent.com/anwarullah2007/kattidam/main/docs/screenshots/admin-products.png" alt="Kattidam admin product management" width="100%" /></a> |
+| **Catalog search & filtering** | **Product management** |
+
+**What I've built**
+- 🛒 Customer storefront with product discovery, category filtering, technical specifications, stock visibility, and a persistent shopping cart.
 - 📦 Admin panel for product, category, and inventory management.
-- 🔐 JWT-protected admin authentication.
-- ⚙️ REST API with a layered Express architecture and MySQL database.
+- 🔐 JWT-protected administrator authentication.
+- ⚙️ Layered Express REST API backed by MySQL, with parameterized queries.
 
 **Built with:** React · Vite · Tailwind CSS · Node.js · Express · MySQL
+
+<sub>Current MVP showcase — checkout, payments, customer accounts and order tracking are future scope.</sub>
 
 ---
 
