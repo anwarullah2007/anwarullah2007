@@ -48,12 +48,15 @@ I'm **Mohamed Anwaarullah**, a B.Tech Computer Science student specializing in *
 
 A full-stack construction-materials e-commerce platform designed for builders, contractors, site engineers, and homebuilders.
 
-| Customer experience | Admin experience |
-|:--:|:--:|
-| <a href="https://github.com/anwarullah2007/kattidam/blob/main/docs/screenshots/storefront-home.png"><img src="https://raw.githubusercontent.com/anwarullah2007/kattidam/main/docs/screenshots/storefront-home.png" alt="Kattidam customer storefront homepage" width="100%" /></a> | <a href="https://github.com/anwarullah2007/kattidam/blob/main/docs/screenshots/admin-dashboard.png"><img src="https://raw.githubusercontent.com/anwarullah2007/kattidam/main/docs/screenshots/admin-dashboard.png" alt="Kattidam admin dashboard" width="100%" /></a> |
-| **Storefront & material discovery** | **Admin dashboard & inventory overview** |
-| <a href="https://github.com/anwarullah2007/kattidam/blob/main/docs/screenshots/catalog-filter.png"><img src="https://raw.githubusercontent.com/anwarullah2007/kattidam/main/docs/screenshots/catalog-filter.png" alt="Kattidam materials catalog and filters" width="100%" /></a> | <a href="https://github.com/anwarullah2007/kattidam/blob/main/docs/screenshots/admin-products.png"><img src="https://raw.githubusercontent.com/anwarullah2007/kattidam/main/docs/screenshots/admin-products.png" alt="Kattidam admin product management" width="100%" /></a> |
-| **Catalog search & filtering** | **Product management** |
+<div align="center">
+
+<a href="https://github.com/anwarullah2007/kattidam">
+  <img src="https://raw.githubusercontent.com/anwarullah2007/anwarullah2007/main/assets/kattidam-button.svg" alt="Explore Kattidam project repository" width="420" />
+</a>
+
+<sub>Explore the source code, implementation details, documentation, and project screenshots in the repository.</sub>
+
+</div>
 
 **What I've built**
 - 🛒 Customer storefront with product discovery, category filtering, technical specifications, stock visibility, and a persistent shopping cart.
@@ -70,6 +73,8 @@ A full-stack construction-materials e-commerce platform designed for builders, c
 ## 📊 GitHub Activity
 
 <div align="center">
+
+<img src="https://raw.githubusercontent.com/anwarullah2007/anwarullah2007/main/assets/activity-accent.svg" alt="" width="85%" />
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=anwarullah2007&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anwarullah2007&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Most used languages" />
