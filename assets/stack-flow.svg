@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="350" viewBox="0 0 900 350" role="img" aria-labelledby="title desc">
+<title id="title">Anwaarullah's developer toolkit and AI learning journey</title>
+<desc id="desc">A dark illustrated flow of frontend, backend, database, and AI exploration skills, connected by animated data particles.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17133b"/><stop offset="1" stop-color="#081d2c"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#2dd4bf"/><stop offset=".52" stop-color="#60a5fa"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+  <radialGradient id="tealGlow"><stop stop-color="#2dd4bf" stop-opacity=".25"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
+  <radialGradient id="violetGlow"><stop stop-color="#a78bfa" stop-opacity=".24"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="9"/></filter>
+  <clipPath id="clip"><rect width="900" height="350" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="900" height="350" rx="20" fill="url(#bg)"/>
+<circle cx="110" cy="80" r="120" fill="url(#tealGlow)"/>
+<circle cx="800" cy="285" r="150" fill="url(#violetGlow)"/>
+<text x="34" y="37" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="1.4">MY DEVELOPER TOOLKIT</text>
+<text x="34" y="59" fill="#94a3b8" font-family="Arial,sans-serif" font-size="11" letter-spacing="1.6">FROM INTERFACE TO DATA — WITH AI ON THE HORIZON</text>
+<path d="M34 72H866" stroke="#334155" stroke-width="1"/>
+<!-- connectors behind the cards -->
+<path d="M220 180H244 M435 180H459 M650 180H674" stroke="#456078" stroke-width="3" stroke-linecap="round"/>
+<path d="M220 180H244 M435 180H459 M650 180H674" stroke="url(#edge)" stroke-width="1.5" stroke-linecap="round" opacity=".8"/>
+<!-- Animated data packets -->
+<circle r="4.5" fill="#5eead4"><animateMotion dur="2.4s" repeatCount="indefinite" path="M220 180H244"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="2.4s" repeatCount="indefinite"/></circle>
+<circle r="4.5" fill="#60a5fa"><animateMotion dur="2.4s" begin=".8s" repeatCount="indefinite" path="M435 180H459"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="2.4s" begin=".8s" repeatCount="indefinite"/></circle>
+<circle r="4.5" fill="#c4b5fd"><animateMotion dur="2.4s" begin="1.6s" repeatCount="indefinite" path="M650 180H674"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="2.4s" begin="1.6s" repeatCount="indefinite"/></circle>
+<!-- Frontend -->
+<g>
+<rect x="28" y="100" width="192" height="160" rx="16" fill="#12283a" stroke="#2dd4bf" stroke-opacity=".65"/>
+<rect x="28" y="100" width="192" height="4" rx="2" fill="#2dd4bf"/>
+<circle cx="57" cy="137" r="16" fill="#163e4b"/><text x="57" y="142" fill="#5eead4" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700">UI</text>
+<text x="83" y="141" fill="#f0fdfa" font-family="Arial,sans-serif" font-size="15" font-weight="700">Frontend</text>
+<text x="46" y="180" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="12">JavaScript</text>
+<text x="46" y="202" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="12">React · HTML · CSS</text>
+<text x="46" y="224" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="12">Tailwind CSS</text>
+<circle cx="195" cy="124" r="3" fill="#5eead4"><animate attributeName="opacity" values=".25;1;.25" dur="2.2s" repeatCount="indefinite"/></circle>
+</g>
+<!-- Backend -->
+<g>
+<rect x="243" y="100" width="192" height="160" rx="16" fill="#17253d" stroke="#60a5fa" stroke-opacity=".7"/>
+<rect x="243" y="100" width="192" height="4" rx="2" fill="#60a5fa"/>
+<circle cx="272" cy="137" r="16" fill="#1e3557"/><text x="272" y="142" fill="#93c5fd" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700">API</text>
+<text x="298" y="141" fill="#eff6ff" font-family="Arial,sans-serif" font-size="15" font-weight="700">Backend</text>
+<text x="261" y="180" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="12">Node.js · Express</text>
+<text x="261" y="202" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="12">REST APIs</text>
+<text x="261" y="224" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="12">Authentication</text>
+<circle cx="410" cy="124" r="3" fill="#93c5fd"><animate attributeName="opacity" values="1;.25;1" dur="2.8s" repeatCount="indefinite"/></circle>
+</g>
+<!-- Data -->
+<g>
+<rect x="458" y="100" width="192" height="160" rx="16" fill="#1b2540" stroke="#a78bfa" stroke-opacity=".7"/>
+<rect x="458" y="100" width="192" height="4" rx="2" fill="#a78bfa"/>
+<circle cx="487" cy="137" r="16" fill="#352c59"/><text x="487" y="142" fill="#c4b5fd" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700">DB</text>
+<text x="513" y="141" fill="#f5f3ff" font-family="Arial,sans-serif" font-size="15" font-weight="700">Data</text>
+<text x="476" y="180" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="12">MySQL</text>
+<text x="476" y="202" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="12">SQL · Data modelling</text>
+<text x="476" y="224" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="12">Git · GitHub</text>
+<circle cx="625" cy="124" r="3" fill="#c4b5fd"><animate attributeName="opacity" values=".2;1;.2" dur="2.5s" repeatCount="indefinite"/></circle>
+</g>
+<!-- AI exploration -->
+<g>
+<rect x="673" y="100" width="199" height="160" rx="16" fill="#25213f" stroke="#f0abfc" stroke-opacity=".8"/>
+<rect x="673" y="100" width="199" height="4" rx="2" fill="#e879f9"/>
+<circle cx="702" cy="137" r="16" fill="#49305a"/><text x="702" y="142" fill="#f0abfc" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700">AI</text>
+<text x="728" y="141" fill="#fdf4ff" font-family="Arial,sans-serif" font-size="15" font-weight="700">Exploring</text>
+<text x="691" y="180" fill="#f5d0fe" font-family="Arial,sans-serif" font-size="12">Generative AI</text>
+<text x="691" y="202" fill="#f5d0fe" font-family="Arial,sans-serif" font-size="12">Agentic AI</text>
+<text x="691" y="224" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="11">Learning in progress ↗</text>
+<circle cx="847" cy="124" r="3" fill="#f0abfc"><animate attributeName="opacity" values=".25;1;.25" dur="1.9s" repeatCount="indefinite"/></circle>
+</g>
+<!-- footer motion trail -->
+<path d="M40 294H860" stroke="#334155" stroke-width="1"/>
+<text x="40" y="320" fill="#94a3b8" font-family="Arial,sans-serif" font-size="11" letter-spacing="1.2">BUILD  •  LEARN  •  EXPLORE</text>
+<text x="860" y="320" fill="#64748b" font-family="Arial,sans-serif" font-size="11" text-anchor="end">ANWAARULLAH</text>
+</g>
+</svg>
