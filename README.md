@@ -42,8 +42,6 @@ I'm **Mohamed Anwaarullah**, a B.Tech Computer Science student specializing in *
   <img src="https://raw.githubusercontent.com/anwarullah2007/anwarullah2007/main/assets/kattidam-showcase.svg" alt="Animated Kattidam architecture showcase connecting customer storefront, Express REST API, MySQL database and admin panel" width="100%" />
 </a>
 
-**[Explore Kattidam on GitHub →](https://github.com/anwarullah2007/kattidam)**
-
 </div>
 
 A full-stack construction-materials e-commerce platform designed for builders, contractors, site engineers, and homebuilders.
